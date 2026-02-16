@@ -1,0 +1,311 @@
+{
+  "rootFolder": "c:\\Users\\mandar_bhingarkar\\OneDrive - Persistent Systems Limited\\SASVA\\Hackathon (VBA To DotNet)\\DotNetAPI\\StockAnalysis.API",
+  "analyzedAt": "2026-02-15T09:34:39.329Z",
+  "rootStructure": [
+    {
+      "name": "appsettings.Development.json",
+      "type": "file",
+      "size": 262,
+      "lines": 14
+    },
+    {
+      "name": "appsettings.json",
+      "type": "file",
+      "size": 141,
+      "lines": 9
+    },
+    {
+      "name": "bin",
+      "type": "dir"
+    },
+    {
+      "name": "Controllers",
+      "type": "dir"
+    },
+    {
+      "name": "Data",
+      "type": "dir"
+    },
+    {
+      "name": "Models",
+      "type": "dir"
+    },
+    {
+      "name": "obj",
+      "type": "dir"
+    },
+    {
+      "name": "Program.cs",
+      "type": "file",
+      "size": 1061,
+      "lines": 44
+    },
+    {
+      "name": "Properties",
+      "type": "dir"
+    },
+    {
+      "name": "Services",
+      "type": "dir"
+    },
+    {
+      "name": "StockAnalysis.API.csproj",
+      "type": "file",
+      "size": 625,
+      "lines": 17
+    },
+    {
+      "name": "StockAnalysis.API.sln",
+      "type": "file",
+      "size": 1128,
+      "lines": 25
+    }
+  ],
+  "rootFileSnippets": {
+    "appsettings.Development.json": [
+      "{",
+      "\"Logging\": {",
+      "\"LogLevel\": {",
+      "\"Default\": \"Information\",",
+      "\"Microsoft.AspNetCore\": \"Warning\"",
+      "}",
+      "},",
+      "\"ConnectionStrings\": {",
+      "\"DefaultConnection\": \"Data Source=stocks.db\"",
+      "},"
+    ],
+    "appsettings.json": [
+      "{",
+      "\"Logging\": {",
+      "\"LogLevel\": {",
+      "\"Default\": \"Information\",",
+      "\"Microsoft.AspNetCore\": \"Warning\"",
+      "}",
+      "},",
+      "\"AllowedHosts\": \"*\"",
+      "}"
+    ],
+    "Program.cs": [
+      "var builder = WebApplication.CreateBuilder(args);",
+      "",
+      "// Configure Kestrel to listen on specific ports without Docker",
+      "builder.WebHost.ConfigureKestrel(serverOptions =>",
+      "{",
+      "serverOptions.ListenAnyIP(5001); // HTTP port for local development",
+      "});",
+      "",
+      "// Add services to the container.",
+      "builder.Services.AddControllers();"
+    ],
+    "StockAnalysis.API.csproj": [
+      "<Project Sdk=\"Microsoft.NET.Sdk.Web\">",
+      "",
+      "<PropertyGroup>",
+      "<TargetFramework>net7.0</TargetFramework>",
+      "<Nullable>enable</Nullable>",
+      "<ImplicitUsings>enable</ImplicitUsings>",
+      "</PropertyGroup>",
+      "",
+      "<ItemGroup>",
+      "<PackageReference Include=\"Microsoft.AspNetCore.OpenApi\" Version=\"7.0.10\" />"
+    ],
+    "StockAnalysis.API.sln": [
+      "Microsoft Visual Studio Solution File, Format Version 12.00",
+      "# Visual Studio Version 17",
+      "VisualStudioVersion = 17.5.2.0",
+      "MinimumVisualStudioVersion = 10.0.40219.1",
+      "Project(\"{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}\") = \"StockAnalysis.API\", \"StockAnalysis.API.csproj\", \"{A6B1C52A-9F28-8DA6-868E-A92C6849220F}\"",
+      "EndProject",
+      "Global",
+      "GlobalSection(SolutionConfigurationPlatforms) = preSolution",
+      "Debug|Any CPU = Debug|Any CPU",
+      "Release|Any CPU = Release|Any CPU"
+    ]
+  },
+  "importantFolders": [
+    {
+      "path": "Services",
+      "category": "backend",
+      "fileCount": 3,
+      "primaryLanguage": "C#"
+    }
+  ],
+  "readmeParagraphs": {},
+  "totals": {
+    "numFiles": 14,
+    "numDirs": 7,
+    "totalSizeBytes": 33456,
+    "totalLinesOfCode": 891
+  },
+  "fileCategories": {
+    "config": 3,
+    "source": 8,
+    "other": 3
+  },
+  "linesOfCodePerLanguage": {
+    "C#": 891
+  },
+  "filesPerLanguage": {
+    "C#": 8
+  },
+  "projectTypes": [
+    ".NET Solution",
+    "C# (.NET)"
+  ],
+  "frameworks": [
+    "ASP.NET Core"
+  ],
+  "entryPoints": [
+    "Program.cs"
+  ],
+  "ciCdTools": [],
+  "packageManagers": [
+    "NuGet"
+  ],
+  "topLevelDirectories": [
+    {
+      "name": "Services",
+      "numFiles": 3,
+      "totalLoc": 420,
+      "dominantLanguage": "C#"
+    },
+    {
+      "name": "Controllers",
+      "numFiles": 2,
+      "totalLoc": 322,
+      "dominantLanguage": "C#"
+    },
+    {
+      "name": "Models",
+      "numFiles": 1,
+      "totalLoc": 74,
+      "dominantLanguage": "C#"
+    },
+    {
+      "name": "Data",
+      "numFiles": 2,
+      "totalLoc": 31,
+      "dominantLanguage": "C#"
+    },
+    {
+      "name": "Properties",
+      "numFiles": 1,
+      "totalLoc": 0
+    }
+  ],
+  "detailedDirectories": [
+    {
+      "path": "Services",
+      "name": "Services",
+      "level": 1,
+      "numFiles": 3,
+      "totalLoc": 420,
+      "dominantLanguage": "C#",
+      "category": "Service",
+      "description": "Service module with 3 files (C#)",
+      "subdirectories": []
+    },
+    {
+      "path": "Controllers",
+      "name": "Controllers",
+      "level": 1,
+      "numFiles": 2,
+      "totalLoc": 322,
+      "dominantLanguage": "C#",
+      "category": "Controllers",
+      "description": "Controllers module with 2 files (C#)",
+      "subdirectories": []
+    },
+    {
+      "path": "Models",
+      "name": "Models",
+      "level": 1,
+      "numFiles": 1,
+      "totalLoc": 74,
+      "dominantLanguage": "C#",
+      "category": "Models/Entities",
+      "description": "Models/Entities module with 1 files (C#)",
+      "subdirectories": []
+    },
+    {
+      "path": "Data",
+      "name": "Data",
+      "level": 1,
+      "numFiles": 2,
+      "totalLoc": 31,
+      "dominantLanguage": "C#",
+      "category": "Data",
+      "description": "Data module with 2 files (C#)",
+      "subdirectories": []
+    },
+    {
+      "path": "Properties",
+      "name": "Properties",
+      "level": 1,
+      "numFiles": 1,
+      "totalLoc": 0,
+      "category": "General",
+      "description": "General module with 1 files",
+      "subdirectories": []
+    }
+  ],
+  "architecturalInsights": {
+    "coreApplications": [
+      {
+        "path": "Services",
+        "name": "Services",
+        "level": 1,
+        "numFiles": 3,
+        "totalLoc": 420,
+        "dominantLanguage": "C#",
+        "category": "Service",
+        "description": "Service module with 3 files (C#)",
+        "subdirectories": []
+      }
+    ],
+    "entryPointDetails": [
+      {
+        "path": "..\\..\\..\\..\\..\\AppData\\Local\\Programs\\Microsoft VS Code\\Program.cs",
+        "type": ".NET Console/Web Application",
+        "description": "Main application entry point"
+      }
+    ],
+    "serviceArchitecture": {
+      "microservices": [
+        "Services"
+      ],
+      "monoliths": [],
+      "libraries": []
+    },
+    "layeredArchitecture": {
+      "presentation": [
+        "Controllers"
+      ],
+      "business": [
+        "Services"
+      ],
+      "data": [
+        "Data"
+      ],
+      "infrastructure": []
+    }
+  },
+  "largeFiles": [],
+  "dependencies": {
+    "production": [
+      "Microsoft.AspNetCore.OpenApi",
+      "Microsoft.EntityFrameworkCore.SqlServer",
+      "Swashbuckle.AspNetCore",
+      "CsvHelper",
+      "Microsoft.AspNetCore.Cors"
+    ],
+    "development": [],
+    "total": 5
+  },
+  "complexity": {
+    "averageFileSize": 63.642857142857146,
+    "maxFileSize": 0,
+    "nestedDepth": 0,
+    "estimatedComplexity": "low"
+  }
+}
